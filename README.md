@@ -9,9 +9,10 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
-##como é o projeto 
-o fogo do projeto eu vou estar em aparelhos leves antigos e rodar em qualquer aparelho Android 
-# como é feito os litros de sistema 
+## como é o projeto 
+o fogo do projeto eu vou estar em aparelhos leves antigos e rodar em qualquer aparelho Android
+
+## como é feito os litros de sistema 
 você precisa do Android 7 para cima 
 e também funciona da nova versão do Android 
 e para mim essa versão traz o uso de memória RAM muito pequena e também de GPU só quer ser leve e fácil rodar em qualquer aparelho 
