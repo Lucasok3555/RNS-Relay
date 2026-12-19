@@ -18,4 +18,11 @@ você precisa do Android 7 para cima
 e também funciona da nova versão do Android 
 e para mim essa versão traz o uso de memória RAM muito pequena e também de GPU só quer ser leve e fácil rodar em qualquer aparelho 
 
+## licença de código aberto 
+para a função do Bluetooth
+https://github.com/torlando-tech/ble-reticulum
+estou reservados todos os direitos
+e para mim direitos para: Google IA stúdio ©
+
 esse projeto eu tô valendo para o amor e para ajudar o pessoal em aparelhos antigos poderia virar um nó da rede
+
