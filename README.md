@@ -9,7 +9,7 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
-## como é o projeto 
+## como é o projeto
 o fogo do projeto eu vou estar em aparelhos leves antigos e rodar em qualquer aparelho Android
 
 ## como é feito os litros de sistema 
