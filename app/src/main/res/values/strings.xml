@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">RNS Relay</string>
+
+    <!-- Navegação -->
+    <string name="nav_home">Início</string>
+    <string name="nav_interfaces">Interfaces</string>
+    <string name="nav_logs">Registro</string>
+
+    <!-- Notificação do serviço -->
+    <string name="notif_channel_name">Serviço Reticulum Relay</string>
+    <string name="notif_channel_desc">Mantém o nó de transporte Reticulum ativo em segundo plano com baixo consumo.</string>
+    <string name="notif_title_running">RNS Relay · Transport Node ativo</string>
+    <string name="notif_title_starting">RNS Relay · Conectando interfaces…</string>
+    <string name="notif_action_stop">Parar</string>
+    <string name="notif_action_open">Abrir</string>
+
+    <!-- Tela Inicial -->
+    <string name="home_subtitle">Reticulum Network · Transport Node</string>
+    <string name="status_running">Rodando</string>
+    <string name="status_starting">Iniciando</string>
+    <string name="status_stopped">Parado</string>
+    <string name="status_error">Atenção</string>
+    <string name="status_role_badge">TRANSPORT NODE</string>
+    <string name="btn_start_node">Iniciar relé</string>
+    <string name="btn_stop_node">Parar relé</string>
+    <string name="label_node_identity">Identidade do nó</string>
+    <string name="label_uptime">Tempo ativo</string>
+    <string name="label_ram">Memória RAM</string>
+    <string name="label_packets_relayed">Pacotes retransmitidos</string>
+    <string name="label_active_interfaces">Interfaces ativas</string>
+    <string name="label_traffic_rx">Recebido</string>
+    <string name="label_traffic_tx">Enviado</string>
+
+    <!-- Inicialização no Boot -->
+    <string name="boot_section_title">Inicialização e energia</string>
+    <string name="boot_toggle_title">Iniciar quando o sistema ligar</string>
+    <string name="boot_toggle_desc">Executa o relé automaticamente em segundo plano ao reiniciar o Android.</string>
+    <string name="low_power_toggle_title">Modo economia de bateria</string>
+    <string name="low_power_toggle_desc">Usa varredura BLE Low Power, buffers pequenos e backoff longo.</string>
+    <string name="battery_opt_title">Segundo plano sem restrições</string>
+    <string name="battery_opt_desc">Abrir configurações de bateria do Android para evitar interrupção do relé.</string>
+    <string name="battery_opt_action">Ajustar</string>
+
+    <!-- Compartilhar instância -->
+    <string name="share_card_title">Compartilhar instância local</string>
+    <string name="share_card_desc">Permite que Columba, Sideband, NomadNet e outros apps Reticulum usem este relé em vez de abrir novas conexões.</string>
+    <string name="share_toggle_label">Instância compartilhada (TCP local)</string>
+    <string name="share_endpoint_label">Endpoint local</string>
+    <string name="share_clients_label">Apps conectados</string>
+    <string name="btn_share_instance">Compartilhar instância</string>
+    <string name="btn_copy_config">Copiar config</string>
+    <string name="msg_config_copied">Configuração da instância copiada!</string>
+    <string name="msg_hash_copied">Identidade do nó copiada!</string>
+    <string name="share_chooser_title">Compartilhar instância Reticulum</string>
+
+    <!-- Aba Interfaces -->
+    <string name="interfaces_title">Interfaces</string>
+    <string name="interfaces_subtitle">Gerencie rede universal, Bluetooth Columba e nós TCP/IP.</string>
+    <string name="section_network_universal">Rede universal</string>
+    <string name="network_universal_title">Todos os meios de rede</string>
+    <string name="network_universal_desc">Suporta cabo (Ethernet), Wi-Fi, dados móveis (4G/5G), VPN e qualquer meio ativo com reconexão automática.</string>
+    <string name="network_status_offline">Sem rede ativa</string>
+    <string name="network_medium_wifi">Wi-Fi</string>
+    <string name="network_medium_cellular">Dados móveis</string>
+    <string name="network_medium_ethernet">Cabo / Ethernet</string>
+    <string name="network_medium_vpn">VPN</string>
+    <string name="network_medium_bluetooth">Bluetooth PAN</string>
+    <string name="network_medium_other">Outro meio</string>
+
+    <string name="section_bluetooth_columba">Bluetooth LE (Columba)</string>
+    <string name="ble_title">Interface Bluetooth Columba</string>
+    <string name="ble_desc">Compatível com clientes Columba usando protocolo ble-reticulum (GATT Central + Periférico com handshake de 16 bytes).</string>
+    <string name="ble_perm_needed">Permissão de Bluetooth necessária para anunciar e descobrir nós Columba próximos.</string>
+    <string name="ble_perm_grant">Permitir Bluetooth</string>
+    <string name="ble_status_off">Bluetooth desligado no aparelho</string>
+    <string name="ble_status_unavailable">Bluetooth LE indisponível</string>
+    <string name="ble_peers_label">Peers BLE</string>
+    <string name="ble_mtu_label">MTU</string>
+    <string name="ble_uuid_label">UUID do serviço</string>
+    <string name="ble_edit_uuids">Configurar UUIDs</string>
+
+    <string name="section_tcp_interfaces">Interfaces IP / TCP</string>
+    <string name="btn_add_interface">Adicionar interface</string>
+    <string name="empty_tcp_title">Nenhuma interface TCP/IP</string>
+    <string name="empty_tcp_desc">Adicione um servidor Reticulum como rns.beleth.net:4242 para conectar à rede.</string>
+    <string name="state_connected">Conectado</string>
+    <string name="state_connecting">Conectando…</string>
+    <string name="state_waiting">Aguardando rede</string>
+    <string name="state_listening">Aguardando peers</string>
+    <string name="state_advertising">Anunciando BLE</string>
+    <string name="state_disabled">Desativada</string>
+    <string name="state_error">Falha</string>
+
+    <!-- Dialogs / Sheets -->
+    <string name="dialog_add_title">Nova interface IP / TCP</string>
+    <string name="dialog_edit_title">Editar interface</string>
+    <string name="field_name">Nome da interface</string>
+    <string name="field_host">Endereço IP ou domínio</string>
+    <string name="field_port">Porta TCP</string>
+    <string name="field_mode">Modo de transporte</string>
+    <string name="field_hint_host">rns.beleth.net</string>
+    <string name="field_hint_port">4242</string>
+    <string name="field_hint_name">Beleth RNS Hub</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_edit">Editar</string>
+    <string name="confirm_delete_title">Remover interface?</string>
+    <string name="confirm_delete_body">A interface %1$s será removida e desconectada.</string>
+    <string name="error_invalid_host">Informe um endereço IP ou host válido.</string>
+    <string name="error_invalid_port">Informe uma porta entre 1 e 65535.</string>
+    <string name="dialog_ble_title">Configuração BLE Columba</string>
+    <string name="field_service_uuid">Service UUID</string>
+    <string name="field_rx_uuid">RX Characteristic UUID</string>
+    <string name="field_tx_uuid">TX Characteristic UUID</string>
+    <string name="field_id_uuid">Identity Characteristic UUID</string>
+    <string name="action_restore_defaults">Restaurar padrão Columba</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Registro de atividade</string>
+    <string name="logs_subtitle">Últimos 60 eventos em memória circular leve.</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_tcp">TCP/IP</string>
+    <string name="filter_ble">BLE</string>
+    <string name="filter_system">Sistema</string>
+    <string name="action_clear_logs">Limpar</string>
+    <string name="empty_logs_title">Sem eventos ainda</string>
+    <string name="empty_logs_desc">Inicie o relé para acompanhar conexões TCP, handshakes BLE e pacotes HDLC.</string>
+
+    <!-- Compatibilidade -->
+    <string name="compat_chip_label">Android %1$s · API %2$d</string>
+</resources>

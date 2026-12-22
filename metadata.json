@@ -1,0 +1,6 @@
+{
+  "name": "RNS Relay",
+  "description": "Relé Transport Node da rede Reticulum Network com suporte a TCP/IP, Bluetooth LE compatível com Columba, execução em segundo plano e instância compartilhada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
